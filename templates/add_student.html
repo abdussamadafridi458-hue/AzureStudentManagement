@@ -1,0 +1,31 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+<div class="form-card">
+    <h1>Add New Student</h1>
+    <p>Enter the student's information below.</p>
+
+    <form method="POST">
+        <label>Full Name</label>
+        <input type="text" name="name"
+               placeholder="Enter student name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter email address" required>
+
+        <label>Department</label>
+        <input type="text" name="department"
+               placeholder="Enter department" required>
+
+        <button type="submit" class="button">
+            Save Student
+        </button>
+    </form>
+
+    <a href="{{ url_for('home') }}" class="back-link">
+        Back to Dashboard
+    </a>
+</div>
+{% endblock %}
